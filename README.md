@@ -3,9 +3,9 @@
 **Product Owner — Accounting, Tax & ERP Systems**
 
 I lead the delivery of accounting, tax, and ERP solutions for enterprise clients in Thailand — from e-Tax Invoice platforms and vendor portals to ERP integrations and process automation.
-My team runs on an AI-assisted engineering workflow, where every change is independently reviewed and tested before release.
+I translate business and tax requirements into reliable systems, with a disciplined review and testing process before every release.
 
-ดูแลการพัฒนาระบบบัญชี ภาษี และ ERP ให้ลูกค้าองค์กร ด้วยกระบวนการพัฒนาที่ใช้ AI ร่วมกับการตรวจสอบคุณภาพอย่างเข้มงวด
+ดูแลการพัฒนาระบบบัญชี ภาษี และ ERP ให้ลูกค้าองค์กร — แปลงความต้องการทางธุรกิจและภาษีให้เป็นระบบที่ใช้งานได้จริง พร้อมกระบวนการตรวจสอบและทดสอบก่อนขึ้นระบบทุกครั้ง
 
 ---
 
@@ -15,7 +15,6 @@ My team runs on an AI-assisted engineering workflow, where every change is indep
 - **ERP Integration & Customization** — SAP Business One add-ons, NetSuite (SuiteScript), QuickBooks Online integration
 - **Tax Operations** — tax dashboards, automated reconciliation of input-tax documents, approval workflows
 - **Process Automation** — RPA for bank statement processing and back-office tasks
-- **AI-Assisted Engineering** — multi-agent development workflow (developer → reviewer → team assistant) used in day-to-day delivery
 
 ### Selected Work
 
@@ -26,7 +25,7 @@ My team runs on an AI-assisted engineering workflow, where every change is indep
 | **Tax Back-office** | Tax dashboard, automated input-tax reconciliation, auto-approval rules, session security controls |
 | **ERP Extensions** | e-Tax receipt customization on NetSuite; billing-to-incoming-payment add-on for SAP Business One |
 | **Bank Statement RPA** | Automated conversion and import of bank statements using UiPath |
-| **AI Team Assistant** | Discord-based assistant that routes tasks to AI developer and reviewer agents, reports results, and provides daily summaries |
+| **Team Workflow Assistant** | Discord-based assistant for task intake, routing, status reporting, and daily team summaries |
 
 <sub>Client projects are maintained in private repositories. Details are shared in accordance with client confidentiality.</sub>
 
@@ -58,6 +57,7 @@ My team runs on an AI-assisted engineering workflow, where every change is indep
 ### How I Work
 
 - **Evidence over assumptions** — every decision and fix must be backed by verifiable evidence
+- **Human-led, AI-augmented delivery** — AI tools accelerate development, while requirements, design decisions, review, and release approval remain under human ownership
 - **Review before release** — all changes go through independent code review and system integration testing before merge
 - **Controlled delivery** — branch-based development; merges and deployments only on explicit approval
 - **Data protection first** — client data and credentials are handled with strict confidentiality
