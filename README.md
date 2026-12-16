@@ -1,4 +1,4 @@
-## Petch Nampeung
+## Petchnampeung Prajit
 
 **Product Owner — Accounting, Tax & ERP Systems**
 
